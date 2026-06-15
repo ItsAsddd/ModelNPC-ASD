@@ -253,38 +253,6 @@ All three **tab‑complete** model ids live from ModelEngine.
 
 ---
 
-[![](https://raw.githubusercontent.com/ItsAsddd/ItsAsddd/main/mcicons/minecraft_writable_book.png)](#) USING THE WEB PANEL
-=================================================================================================================================================================================================
-
-[![](https://readme-typing-svg.demolab.com?font=VT323&size=42&duration=1&pause=999999&color=D6B37A&center=true&vCenter=true&repeat=false&width=900&lines=STEP+BY+STEP)](#)
-
-<details>
-<summary>
-
-### [![](https://raw.githubusercontent.com/ItsAsddd/ItsAsddd/main/mcicons/minecraft_ender_chest.png)](#) View Detailed — Panel Walkthrough
-
-</summary>
-
-**1. Open the panel** — in game, run `/tw connect`. It gives you a clickable link to the editor (Typewriter self‑hosts it; default `http://localhost:8080`).
-
-**2. Create a page** — in the left **Pages** sidebar, hit **+**. Use a **Manifest** page for NPCs (definitions/instances), and a **Sequence** page for dialogues / interactions.
-
-**3. Add the NPC** — click the **+ Add Entry** button, search `Model NPC`, and add a **Model NPC Definition**.
-> The Definition and Instance are *not* "triggers", so if you have the **`# Trigger`** filter chip active you'll only see the animation actions — remove that chip to see all four entries.
-
-**4. Fill the definition** — set the **Model Id** with the [![](https://raw.githubusercontent.com/ItsAsddd/ItsAsddd/main/mcicons/minecraft_spyglass.png)](#) *edit in‑game* button (the picker), choose a display name, scale, nametag and animations.
-
-**5. Place it** — add a **Model NPC Instance**, point it at the definition, and set **Spawn Location** with its *edit in‑game* button.
-
-**6. Make it interactive (optional)** — on a **Sequence** page, add an **On Entity Interact** event pointing at your definition, and connect it (drag the node) to a **Spoken** dialogue and/or a **Play Model NPC Animation**.
-
-**7. Publish** — click the orange **Staging** button (top right) → **Publish**. Your NPCs spawn in the world.
-
-</details>
-
-> [![](https://raw.githubusercontent.com/ItsAsddd/ItsAsddd/main/mcicons/minecraft_redstone_torch.png)](#) **Buttons at a glance:** `+ Add Entry` (create), the **node graph** (drag between nodes to chain triggers), the [![](https://raw.githubusercontent.com/ItsAsddd/ItsAsddd/main/mcicons/minecraft_spyglass.png)](#) *edit in‑game* icon on a field (content editors), and the orange **Staging → Publish** button.
-
----
 
 [![](https://raw.githubusercontent.com/ItsAsddd/ItsAsddd/main/mcicons/minecraft_iron_bars.png)](#) ENTRIES & PERMISSIONS
 =====================================================================================================================================================================================================
